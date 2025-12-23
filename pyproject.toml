@@ -5,7 +5,10 @@ description = "JaxMaze example for NiceWebRL"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "nicewebrl[jaxmaze] @ git+https://github.com/KempnerInstitute/nicewebrl.git",
+    "nicewebrl @ git+https://github.com/KempnerInstitute/nicewebrl.git",
+    "jaxmaze @ git+https://github.com/wcarvalho/JaxMaze.git",
+    "google-cloud-storage",
+    "jax[cuda12]==0.4.38",
 ]
 
 [project.optional-dependencies]
